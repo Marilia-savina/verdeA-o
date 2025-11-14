@@ -1,0 +1,225 @@
+* {
+  margin: 0; // Remove o espaçamento externo padrão dos navegadores
+  padding: 0; // Remove preenchimento padrão
+  box-sizing: border-box; // Inclui padding e borda no cálculo do tamanho
+
+}
+
+header {
+  background-color: #66bb6a;
+  height: 4em;
+  color: #ffffff;
+
+  //padding-left: 50px; Padding move internamente, movendo da esquerda para a direita
+  //padding-top: 25px; movendo internamente de cima para baixo
+  //padding-bottom: 20px; movendo internamente de baixo para cima (comentar o padding top)
+  //padding-right: 50px; Move internamente da direita para a esquerda
+
+  // margin: 30px; Mostrar que a margin move toda a caixa, movendo os 4 lados (cima, direita, baixo, esquerda)
+  // margin-top: 20px; // top - em cima
+  // margin-left: 30px; // left - esquerda
+  // margin-right: 50px; // right - direita
+  // margin-bottom: 20px; // bottom -  embaixo
+
+  h2 {
+    display:inline-block;// Deixa na mesma linha,e permite o controle de largura e alt0%;
+    padding-left: 20%;
+    margin-top: 1em;
+    font-family: "Sansita Swashed", sans-serif;
+    margin-right: 6%;
+    font-weight: bold 700;
+    
+
+  }
+
+
+  nav {
+    width: 50%; //Com o inline, ele não aceita tamanhos.
+    display: inline-block; // Deixa namesma linha,e permite o controle de largura e altura
+    text-align: end;
+    padding-left: 10%;
+
+    a {
+      margin-left: 60px; // espaço entre os links
+      color: #ffffff;
+      text-decoration: none; //Tira a estilização padrão da tag A
+    }
+  }
+}
+
+.background {
+  height: 60vh;
+  background-image: url("./assets/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #ffffff;
+  text-align: center;
+  padding-bottom:4em;
+
+  h1 {
+    font-size: 5rem;
+    font-family: "Sansita Swashed", sans-serif;
+    padding-top: 1.5em;
+  }
+
+  p {
+    font-family:roboto;
+    font-weight:700px ;
+    text-align: center;
+    padding-top: 1.5em;
+    padding-bottom: 2em;
+
+  }
+
+  button {
+    background-color: #f57b0a;
+    color: #ffffff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    padding-top: 2em;
+    padding-bottom: 1em;
+    width: 25em;
+    height: 5em;
+  }
+}
+
+.cards {
+  width: 100%;
+  display: inline-block;
+  padding-bottom: 3em;
+  margin-bottom: 1em;
+  text-align: center;
+
+}
+
+.card {
+    display: inline-block;
+    width: 20vw;
+    height: 60vh;
+    margin-left: 2em;
+    margin-top: 3em;
+  
+
+  img {
+    width: 100%;
+    border-radius:2em 2em 0 0;
+
+
+
+  }
+
+  h3 {
+    margin-top: 20px;
+    font-size: 1.75rem;
+    font-weight: 700;
+  }
+
+
+  p {
+    margin-top: 20px;
+    font-weight: 400;
+    font-family: roboto;
+    text-align: center;
+    height: .5em;
+  }
+
+  button {
+    background-color: #66bb6a;
+    margin-top: 2em;
+    color: #ffffff;
+    border: none;
+    font-size: 1.25rem;
+    border-radius: 1.5em;
+    text-align: center;
+    width: 9.5em;
+    padding-left: 1em;
+  }
+}
+
+
+
+.formulario{
+  background-color: peru;
+  text-align: center;
+  width: 100%;
+  height: 42rem;
+
+  h3{
+  font-weight: 700;
+  font-size: 3em;
+  margin-bottom: .8em;
+  color: #2A2A2A;
+;
+  }
+
+  p{
+    background-color: #66bb6a;
+    text-align: center;
+    width: 30em;
+    margin-bottom: 2em;
+    margin-left: 11em;
+    font-size: 1.75em;
+    font-weight: 400;
+    color: #767676;
+
+  }
+
+
+  label{
+    background-color: crimson;
+    text-align: center;
+    height: 1.75rem;
+    color: #2A2A2A;
+    
+  }
+  input{
+    //background-color: rgb(9, 110, 9);
+    width: 60%;
+    margin-bottom: 2.4em;
+    border-radius: 1em;
+    height: 3.38em;
+    color: #ffffff;
+  }
+
+  select{
+    background-color: fuchsia;
+    width: 60%;
+    height: 3.38em;
+    border-radius: 1em;
+    margin-bottom: 3.4em;
+
+  }
+
+  .caixaf{
+    background-color: #f57b0a;
+    text-align: start;
+    margin-left: 30%;
+    height: 29em;
+  }
+
+  button{
+    height: 3.38em;
+    width: 60%;
+    border-radius: 1em;
+    background-color: #66bb6a;
+    color: #ffffff;
+    font-weight: 700;
+  }
+
+  
+  }
+
+.rodape{
+    background-color:#66bb6a;
+    width: 100%;
+    height: 3em;
+    text-align: center;
+    padding: 1em;
+    font-size: 1.3em;
+    font-weight: 700;
+    color: #ffffff;
+    margin-top: 3em;
+
+
+}    
