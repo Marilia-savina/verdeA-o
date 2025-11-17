@@ -7,7 +7,7 @@
 
 header {
   background-color: #66bb6a;
-  height: 4em;
+  height: 5em;
   color: #ffffff;
 
   //padding-left: 50px; Padding move internamente, movendo da esquerda para a direita
@@ -24,10 +24,12 @@ header {
   h2 {
     display:inline-block;// Deixa na mesma linha,e permite o controle de largura e alt0%;
     padding-left: 20%;
-    margin-top: 1em;
     font-family: "Sansita Swashed", sans-serif;
     margin-right: 6%;
     font-weight: bold 700;
+    font-size: 2rem;
+    margin-top: .9rem;
+
     
 
   }
@@ -38,6 +40,8 @@ header {
     display: inline-block; // Deixa namesma linha,e permite o controle de largura e altura
     text-align: end;
     padding-left: 10%;
+    font-size: 1.3rem;
+    font-weight: 700;
 
     a {
       margin-left: 60px; // espaço entre os links
@@ -48,13 +52,14 @@ header {
 }
 
 .background {
-  height: 60vh;
+  height: 90vh;
   background-image: url("./assets/background.png");
   background-repeat: no-repeat;
   background-size: cover;
   color: #ffffff;
   text-align: center;
   padding-bottom:4em;
+
 
   h1 {
     font-size: 5rem;
@@ -68,19 +73,21 @@ header {
     text-align: center;
     padding-top: 1.5em;
     padding-bottom: 2em;
+    font-size: 1.3em;
 
   }
 
   button {
-    background-color: #f57b0a;
+    background-color:#66bb6a;
     color: #ffffff;
     border: none;
     padding: 15px 30px;
-    border-radius: 30px;
-    padding-top: 2em;
-    padding-bottom: 1em;
+    border-radius: 60px;
     width: 25em;
-    height: 5em;
+    height: 4em;
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.25rem;
   }
 }
 
@@ -90,12 +97,12 @@ header {
   padding-bottom: 3em;
   margin-bottom: 1em;
   text-align: center;
-
+ // background-color: #66bb6a;
 }
 
 .card {
     display: inline-block;
-    width: 20vw;
+    width: 18rem;
     height: 60vh;
     margin-left: 2em;
     margin-top: 3em;
@@ -104,9 +111,6 @@ header {
   img {
     width: 100%;
     border-radius:2em 2em 0 0;
-
-
-
   }
 
   h3 {
@@ -125,7 +129,6 @@ header {
   }
 
   button {
-    background-color: #66bb6a;
     margin-top: 2em;
     color: #ffffff;
     border: none;
@@ -143,18 +146,20 @@ header {
   background-color: peru;
   text-align: center;
   width: 100%;
-  height: 42rem;
+  height: 55rem;
+
+  
 
   h3{
   font-weight: 700;
   font-size: 3em;
   margin-bottom: .8em;
   color: #2A2A2A;
-;
+
   }
 
   p{
-    background-color: #66bb6a;
+    //background-color: #66bb6a;
     text-align: center;
     width: 30em;
     margin-bottom: 2em;
@@ -167,7 +172,7 @@ header {
 
 
   label{
-    background-color: crimson;
+   // background-color: crimson;
     text-align: center;
     height: 1.75rem;
     color: #2A2A2A;
@@ -183,7 +188,7 @@ header {
   }
 
   select{
-    background-color: fuchsia;
+   // background-color: fuchsia;
     width: 60%;
     height: 3.38em;
     border-radius: 1em;
@@ -192,7 +197,7 @@ header {
   }
 
   .caixaf{
-    background-color: #f57b0a;
+//background-color: #f57b0a;
     text-align: start;
     margin-left: 30%;
     height: 29em;
@@ -220,6 +225,4 @@ header {
     font-weight: 700;
     color: #ffffff;
     margin-top: 3em;
-
-
-}    
+}
